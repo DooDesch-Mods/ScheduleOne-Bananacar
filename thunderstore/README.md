@@ -14,7 +14,7 @@
 ![Game](https://img.shields.io/badge/game-Schedule%20I-purple)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.3+-green)
 ![Needs Chassis](https://img.shields.io/badge/needs-Chassis-orange)
-[![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de)
+[![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/bananacar.svg)](https://polyfill.doomods.com/mod/bananacar)
 
 ![Bananacar](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/header.jpg)
 

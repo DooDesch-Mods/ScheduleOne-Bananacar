@@ -2,16 +2,17 @@
 
 > 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/bananacar](https://support.doodesch.de/bananacar).
 
-**Download:** [Thunderstore](https://thunderstore.io/c/schedule-i/p/DooDesch/Bananacar/) · [GitHub Releases](https://github.com/DooDesch-Mods/ScheduleOne-Bananacar/releases)
+**Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3362) · [Thunderstore](https://thunderstore.io/c/schedule-i/p/DooDesch/Bananacar/) · [GitHub Releases](https://github.com/DooDesch-Mods/ScheduleOne-Bananacar/releases)
 
 > A whole banana on four wheels. Four banana leaf seats, a squeaky horn that fires mini bananas and glitter, and an
 > ESTONIA plate on the back. Jeremy sells it for $4,999. **The idea is Estonia's** - all hail Estonia, patron saint of
 > potassium.
 
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Game](https://img.shields.io/badge/game-Schedule%20I-purple)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.3+-green)
 ![Needs Chassis](https://img.shields.io/badge/needs-Chassis-orange)
-[![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de)
+[![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/bananacar.svg)](https://polyfill.doomods.com/mod/bananacar)
 
 ![Bananacar](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/header.jpg)
 
@@ -44,6 +45,13 @@
   on (seats, cockpit, horn, mirrors, paint).
 
 ## Installation
+
+### Recommended: Nexus Mods
+
+1. Install **MelonLoader** for Schedule I ([melonwiki.xyz](https://melonwiki.xyz/)).
+2. Download Bananacar from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3362) and install it with Vortex,
+   or put **`Bananacar.dll`** into your Schedule I `Mods/` folder.
+3. Get [Chassis](https://www.nexusmods.com/schedule1/mods/2918) from its Nexus page the same way.
 
 ### Thunderstore mod manager
 
