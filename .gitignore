@@ -15,6 +15,7 @@ obj/
 
 # Debug
 Mods/
+__pycache__/
 
 # OS
 Thumbs.db
