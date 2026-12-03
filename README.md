@@ -77,8 +77,10 @@ Join the DooDesch Mods Discord: update pings, polls on what comes next, and play
 
 ## Credits
 
-- **Estonia** - the idea. Without Estonia there is no Bananacar. The plate on the back is theirs.
-- **Steve Braithwaite** - built the real-life Big Banana Car that rolls around the US.
+- **Estonia** - the idea. Their Instagram and TikTok were full of a real banana car, and they were too lazy to mod it
+  in themselves. Without Estonia there is no Bananacar. The plate on the back is theirs.
+- Look reference: [Banana Car: Inventor Turns Pick-Up Truck Into Driveable Banana](https://www.youtube.com/watch?v=4ejrfKg3joc)
+  by Ridiculous Rides.
 
 ## License
 
