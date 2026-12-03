@@ -66,10 +66,4 @@
   <ItemGroup Condition="!Exists('$(ChassisProject)')">
     <Reference Include="Chassis"><HintPath>$(WorkspaceLibPath)/$(Backend)/chassis/Chassis.dll</HintPath><Private>false</Private></Reference>
   </ItemGroup>
-
-  <Target Name="PostBuild" AfterTargets="Build" Condition="'$(OS)' == 'Windows_NT'">
-    <Exec Condition="Exists('$(ModsDirectory)')"
-          Command="cmd /c if exist &quot;$(ModsDirectory)&quot; copy /Y &quot;$(TargetPath)&quot; &quot;$(ModsDirectory)&quot;"
-          ContinueOnError="true" />
-  </Target>
 </Project>
