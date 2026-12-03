@@ -1,3 +1,97 @@
-# Bananacar
+# Bananacar - a Drivable Banana for Schedule I
 
-A drivable banana for Schedule I, built on Chassis. Idea by Estonia.
+> 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/bananacar](https://support.doodesch.de/bananacar).
+
+**Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3362) · [Thunderstore](https://thunderstore.io/c/schedule-i/p/DooDesch/Bananacar/) · [GitHub Releases](https://github.com/DooDesch-Mods/ScheduleOne-Bananacar/releases)
+
+> A whole banana on four wheels. Four banana leaf seats, a squeaky horn that fires mini bananas and glitter, and an
+> ESTONIA plate on the back. Jeremy sells it for $4,999. **The idea is Estonia's** - all hail Estonia, patron saint of
+> potassium.
+
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Game](https://img.shields.io/badge/game-Schedule%20I-purple)
+![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.3+-green)
+![Needs Chassis](https://img.shields.io/badge/needs-Chassis-orange)
+[![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/bananacar.svg)](https://polyfill.doomods.com/mod/bananacar)
+
+![Bananacar](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/header.jpg)
+
+## Features
+
+- **Buy it from Jeremy** at the dealership: ask about his cars, the Bananacar is listed right after the Cheetah,
+  for $4,999. It saves, loads and parks like any other car you own.
+- **Four banana leaf seats** in an open peel. Every seat works; friends ride along in co-op.
+- **Squeaky banana horn.** Each honk shoots mini bananas and glitter over the bonnet.
+- **Banana exhaust.** Floor it and the tailpipes puff out mini bananas; pulling away leaves a short golden peel-out
+  trail behind the rear wheels.
+- **Working cockpit** in first person (key **V**): indicators, hazard lights, headlights, horn, ignition key, auto
+  ignition, cabin light and glovebox. The display shows speed, RPM, odometer and trip; **TRIP** resets the trip.
+- **Cargo hatch** in the tail opens when you use the boot.
+- **Two paint colours** from Chassis tuning: one for the peel, one for the ribs.
+- **Nimble.** A shorter wheelbase, more side grip and up to 44° of steering for tight streets.
+- The **ESTONIA** plate on the back, in honour of the person who had the idea.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![The horn fires mini bananas and glitter](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/horn.jpg) | ![The first-person cockpit with the banana display](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/cockpit.jpg) |
+| ![The ESTONIA plate on the back](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/plate.jpg) | ![Four banana leaf seats in an open peel](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/parked.jpg) |
+
+## Requirements
+
+- [MelonLoader](https://melonwiki.xyz/) 0.7.3 or newer
+- [Chassis](https://www.nexusmods.com/schedule1/mods/2918) 1.14.0 or newer, the vehicle framework the Bananacar is built
+  on (seats, cockpit, horn, mirrors, paint).
+
+## Installation
+
+### Recommended: Nexus Mods
+
+1. Install **MelonLoader** for Schedule I ([melonwiki.xyz](https://melonwiki.xyz/)).
+2. Download Bananacar from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3362) and install it with Vortex,
+   or put **`Bananacar.dll`** into your Schedule I `Mods/` folder.
+3. Get [Chassis](https://www.nexusmods.com/schedule1/mods/2918) from its Nexus page the same way.
+
+### Thunderstore mod manager
+
+Install from the [Thunderstore page](https://thunderstore.io/c/schedule-i/p/DooDesch/Bananacar/) with r2modman or Gale.
+Chassis is pulled in automatically.
+
+### Manual
+
+1. Install MelonLoader and Chassis.
+2. Put `Bananacar.dll` into the game's `Mods` folder.
+
+In co-op, every player needs the Bananacar and the same Chassis.
+
+## Good to know
+
+- **Keep the mod installed for saves that own a Bananacar.** Without the mod, the game's loader stops at the car it
+  does not know, and every car saved after it is missing from that save too.
+- The Bananacar is built at load time from the game's Hounddog and Chassis parts. It ships no model files.
+
+## For mod authors
+
+The Bananacar uses the public Chassis API: a `ChassisProfile` with seats, cockpit controls, gauges and mirrors,
+`RegisterSound` for the horn and `SetPaintTargets` for the two paint colours. The Debug build adds the console command
+`bananacar` (`bananacar help` lists everything).
+
+## Community
+
+[![DooDesch Mods on Discord](https://mods.doodesch.de/img/card.svg)](https://mods.doodesch.de)
+
+Join the DooDesch Mods Discord: update pings, polls on what comes next, and playtests of new mods.
+
+## Credits
+
+- **Estonia** - the idea. Their Instagram and TikTok were full of a real banana car, and they were too lazy to mod it
+  in themselves. Without Estonia there is no Bananacar. The plate on the back is theirs.
+- Look reference: [Banana Car: Inventor Turns Pick-Up Truck Into Driveable Banana](https://www.youtube.com/watch?v=4ejrfKg3joc)
+  by Ridiculous Rides.
+
+## License
+
+See [LICENSE.md](LICENSE.md).
+
+This mod is written with help from generative AI tools (Anthropic Claude, OpenAI Codex).
