@@ -14,7 +14,7 @@
 ![Needs Chassis](https://img.shields.io/badge/needs-Chassis-orange)
 [![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/bananacar.svg)](https://polyfill.doomods.com/mod/bananacar)
 
-[![MLVScan Bananacar.dll](https://mlvscan.com/attestations/att_Rjrxb1I2YBdRmb8MqMlST7R1/badge.svg)](https://mlvscan.com/attestations/att_Rjrxb1I2YBdRmb8MqMlST7R1)
+[![MLVScan Bananacar.dll](https://mlvscan.com/attestations/att_QIT1sNLvmPU2KF1EudG9tNUz/badge.svg)](https://mlvscan.com/attestations/att_QIT1sNLvmPU2KF1EudG9tNUz)
 
 ![Bananacar](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/header.jpg)
 
