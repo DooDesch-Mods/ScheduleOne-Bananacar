@@ -102,7 +102,7 @@ public sealed class BananacarMod : MelonMod
 
             car.vehicleCode = Code;
             // 0.4.7 has the string field vehicleName, 0.4.8 a LocalizedString behind the VehicleName getter.
-            if (!GameCompat.SetText(car, "Bananacar", "vehicleName", "_localizedName"))
+            if (!GameCompat.SetVehicleName(car, "Bananacar"))
                 Log.Warning("Could not set the Bananacar's display name; the game's default name shows.");
             car.vehiclePrice = 4999f;
             car.TopSpeed = Mathf.Min(car.TopSpeed, 18f);
