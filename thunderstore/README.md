@@ -10,7 +10,7 @@
 > ESTONIA plate on the back. Jeremy sells it for $4,999. **The idea is Estonia's** - all hail Estonia, patron saint of
 > potassium.
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.1.0-blue)
 ![Game](https://img.shields.io/badge/game-Schedule%20I-purple)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.3+-green)
 ![Needs Chassis](https://img.shields.io/badge/needs-Chassis-orange)
@@ -44,7 +44,7 @@
 ## Requirements
 
 - MelonLoader 0.7.3 or newer
-- Chassis 1.14.0 or newer (installed with it by your mod manager)
+- Chassis 1.15.1 or newer (installed with it by your mod manager)
 
 ## Installation
 
