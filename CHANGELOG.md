@@ -4,6 +4,15 @@ All notable changes to Bananacar are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 project adheres to Semantic Versioning.
 
+## [1.1.0] - 2026-12-07
+
+### Added
+- Texts follow the game language: German, French, Spanish, Italian, Portuguese, Japanese and Chinese.
+
+### Changed
+- Ready for game update 0.4.8 (also runs on 0.4.7).
+- Needs Chassis 1.15.1.
+
 ## [1.0.0] - 2026-12-03
 
 ### Added
