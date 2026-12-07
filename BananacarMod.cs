@@ -1,4 +1,5 @@
 using Chassis.Api;
+using DooDesch.Compat;
 using HarmonyLib;
 using Il2CppFishNet;
 using Il2CppScheduleOne.DevUtilities;
@@ -100,7 +101,9 @@ public sealed class BananacarMod : MelonMod
                 throw new InvalidOperationException("The donor clone has no FishNet NetworkObject.");
 
             car.vehicleCode = Code;
-            car.vehicleName = "Bananacar";
+            // 0.4.7 has the string field vehicleName, 0.4.8 a LocalizedString behind the VehicleName getter.
+            if (!GameCompat.SetVehicleName(car, "Bananacar"))
+                Log.Warning("Could not set the Bananacar's display name; the game's default name shows.");
             car.vehiclePrice = 4999f;
             car.TopSpeed = Mathf.Min(car.TopSpeed, 18f);
             BananaHandling.Fit(car);
@@ -205,7 +208,14 @@ public sealed class BananacarMod : MelonMod
                 }
                 if (!hasListing) listings.Add(new Jeremy.DealershipListing { vehicleCode = Code });
 
-                salesman.CreateTempLink(link.BaseDialogueOrBranchNodeGuid, ChoiceId, link.TargetNodeGuid);
+                // CreateTempLink (0.4.7) became CreateRuntimeLink with node labels (0.4.8); the link list itself is
+                // the same in both, so the link is added to it directly.
+                salesman.tempLinks.Add(new NodeLinkData
+                {
+                    BaseDialogueOrBranchNodeGuid = link.BaseDialogueOrBranchNodeGuid,
+                    BaseChoiceOrOptionGUID = ChoiceId,
+                    TargetNodeGuid = link.TargetNodeGuid,
+                });
                 existingChoices.Insert(anchor + 1, new DialogueChoiceData
                 {
                     Guid = ChoiceId,
