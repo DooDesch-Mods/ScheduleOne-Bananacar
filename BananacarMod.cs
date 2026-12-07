@@ -1,3 +1,4 @@
+using DooDesch.Localization;
 using Chassis.Api;
 using HarmonyLib;
 using Il2CppFishNet;
@@ -210,7 +211,7 @@ public sealed class BananacarMod : MelonMod
                 {
                     Guid = ChoiceId,
                     ChoiceLabel = Code,
-                    ChoiceText = "The Bananacar (<PRICE>)",
+                    ChoiceText = L10n.T("The Bananacar (<PRICE>)"),
                     ShowWorldspaceDialogue = baseChoice.ShowWorldspaceDialogue,
                 });
                 if (!reportedListing) Log.Msg($"Jeremy offers {Code} for $4,999.");

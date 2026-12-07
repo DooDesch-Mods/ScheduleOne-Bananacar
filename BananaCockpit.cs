@@ -1,3 +1,4 @@
+using DooDesch.Localization;
 using Chassis.Api;
 using Il2CppTMPro;
 using UnityEngine;
@@ -94,12 +95,12 @@ internal static class BananaCockpit
         Lamp("lights", new(.040f, .407f, .893f), new Color(.25f, .65f, 1f));
         Lamp("auto_ignition", new(-.114f, .129f, .786f), new Color(1f, .61f, .12f));
 
-        Switch("indicator_left", "Left indicator", "LEFT", -.141f, Lime);
-        Switch("indicator_right", "Right indicator", "RIGHT", -.073f, Lime);
-        Switch("hazard", "Hazard lights", "HAZ", -.005f, Red, "hazard");
-        Switch("lights", "Headlights", "LIGHT", .063f, Cream, "lights");
-        Switch("trip_reset", "Reset trip meter", "TRIP", .131f, Lime);
-        Switch("auto_ignition", "Auto ignition", "AUTO", -.060f, Cream, "auto_ignition", .129f);
+        Switch("indicator_left", L10n.N("Left indicator"), "LEFT", -.141f, Lime);
+        Switch("indicator_right", L10n.N("Right indicator"), "RIGHT", -.073f, Lime);
+        Switch("hazard", L10n.N("Hazard lights"), "HAZ", -.005f, Red, "hazard");
+        Switch("lights", L10n.N("Headlights"), "LIGHT", .063f, Cream, "lights");
+        Switch("trip_reset", L10n.N("Reset trip meter"), "TRIP", .131f, Lime);
+        Switch("auto_ignition", L10n.N("Auto ignition"), "AUTO", -.060f, Cream, "auto_ignition", .129f);
 
         var keyAt = new Vector3(-.25f, .139f, .795f);
         Piece("BananaKeySocket", "button", keyAt, new(.025f, 0f, .012f), Ink);
@@ -107,7 +108,7 @@ internal static class BananaCockpit
             new(.009f, .03f, .048f), new Color(.65f, .7f, .57f));
         profile.Controls.Add(new ControlProfile
         {
-            Name = "ignition", Label = "Ignition", Action = "ignition", Source = "ignition",
+            Name = "ignition", Label = L10n.N("Ignition"), Action = "ignition", Source = "ignition",
             Path = "Chassis_IgnitionKey", Kind = "toggle", Axis = Vector3.back, Angle = 45f,
         });
         Mark("KEY", new(-.25f, .185f, .804f));
@@ -116,7 +117,7 @@ internal static class BananaCockpit
         Panel("Chassis_DomeLight", cabinAt, new(.06f, .028f, .024f), Cream);
         profile.Controls.Add(new ControlProfile
         {
-            Name = "dome", Label = "Cabin light", Path = "Chassis_DomeLight", Kind = "knob",
+            Name = "dome", Label = L10n.N("Cabin light"), Path = "Chassis_DomeLight", Kind = "knob",
             Min = 0f, Max = 2f, Step = 1f, Angle = 0f, Axis = Vector3.forward, Press = .006f,
         });
         Mark("CABIN", new Vector3(cabinAt.x, .181f, ButtonFaceZ));
@@ -131,12 +132,12 @@ internal static class BananaCockpit
             Cream, parent: "Chassis_GloveboxLid");
         profile.Controls.Add(new ControlProfile
         {
-            Name = "glovebox", Label = "Glovebox", Path = "Chassis_GloveboxLid", Action = "glovebox",
+            Name = "glovebox", Label = L10n.N("Glovebox"), Path = "Chassis_GloveboxLid", Action = "glovebox",
             Axis = Vector3.forward, Press = .005f,
         });
         profile.Controls.Add(new ControlProfile
         {
-            Name = "horn", Label = "Banana horn", Path = "BananaHornButton", Action = "horn",
+            Name = "horn", Label = L10n.N("Banana horn"), Path = "BananaHornButton", Action = "horn",
             Axis = Vector3.forward, Press = .008f,
         });
 
