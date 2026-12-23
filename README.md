@@ -31,6 +31,7 @@
 - **Cargo hatch** in the tail opens when you use the boot.
 - **Two paint colours** from Chassis tuning: one for the peel, one for the ribs.
 - **Nimble.** A shorter wheelbase, more side grip and up to 44° of steering for tight streets.
+- **Banana outfit** in the clothing store: T-shirt, cap and a pair of sneakers that are far too good for this mod.
 - The **ESTONIA** plate on the back, in honour of the person who had the idea.
 
 ## Screenshots
@@ -45,6 +46,7 @@
 - [MelonLoader](https://melonwiki.xyz/) 0.7.3 or newer
 - [Chassis](https://www.nexusmods.com/schedule1/mods/2918) 1.15.1 or newer, the vehicle framework the Bananacar is built
   on (seats, cockpit, horn, mirrors, paint).
+- [S1API](https://thunderstore.io/c/schedule-i/p/ifBars/S1API_Forked/) 3.2.5 or newer, for the banana outfit.
 
 ## Installation
 
@@ -53,25 +55,25 @@
 1. Install **MelonLoader** for Schedule I ([melonwiki.xyz](https://melonwiki.xyz/)).
 2. Download Bananacar from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3362) and install it with Vortex,
    or put **`Bananacar.dll`** into your Schedule I `Mods/` folder.
-3. Get [Chassis](https://www.nexusmods.com/schedule1/mods/2918) from its Nexus page the same way.
+3. Get [Chassis](https://www.nexusmods.com/schedule1/mods/2918) from its Nexus page the same way, and [S1API](https://thunderstore.io/c/schedule-i/p/ifBars/S1API_Forked/).
 
 ### Thunderstore mod manager
 
 Install from the [Thunderstore page](https://thunderstore.io/c/schedule-i/p/DooDesch/Bananacar/) with r2modman or Gale.
-Chassis is pulled in automatically.
+Chassis and S1API are pulled in automatically.
 
 ### Manual
 
-1. Install MelonLoader and Chassis.
+1. Install MelonLoader, Chassis and S1API.
 2. Put `Bananacar.dll` into the game's `Mods` folder.
 
-In co-op, every player needs the Bananacar and the same Chassis.
+In co-op, every player needs the Bananacar and the same Chassis and S1API.
 
 ## Good to know
 
 - **Keep the mod installed for saves that own a Bananacar.** Without the mod, the game's loader stops at the car it
   does not know, and every car saved after it is missing from that save too.
-- The Bananacar is built at load time from the game's Hounddog and Chassis parts. It ships no model files.
+- The Bananacar is built at load time from the game's Hounddog and Chassis parts. The only model the mod ships is the sneaker.
 
 ## For mod authors
 

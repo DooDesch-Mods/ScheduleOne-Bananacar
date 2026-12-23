@@ -63,6 +63,8 @@ internal static class DebugConsole
                     Say("                                    flip > 0 swaps the steering side every flip seconds (slalom)");
                     Say("bananacar vfx on|off               - switches the banana effects on every Bananacar");
                     Say("bananacar honk                    - honks the car you sit in or the nearest one (confetti check)");
+                    Say("bananacar outfit on|body|off|worn|shops - wears the banana outfit; body/off shows or hides your avatar;");
+                    Say("                                    shops lists who sells each piece");
                     Say("bananacar peel                    - plays the peel-out and exhaust on the car you sit in");
                     break;
                 case "info":
@@ -79,6 +81,9 @@ internal static class DebugConsole
                     Say("probe: started on " + car.vehicleCode);
                     break;
                 }
+                case "outfit":
+                    Outfit(parts.Length > 2 ? parts[2].ToLowerInvariant() : "on");
+                    break;
                 case "vfx":
                     BananaVfx.Off = parts.Length > 2 && parts[2].Equals("off", StringComparison.OrdinalIgnoreCase);
                     Say("vfx: effects " + (BananaVfx.Off ? "off" : "on"));
@@ -112,6 +117,38 @@ internal static class DebugConsole
         }
         FlushToConsole();
         return true;
+    }
+
+    // The own avatar is hidden in first person; showing it lets the world camera photograph the clothes.
+    private static void Outfit(string mode)
+    {
+        var player = Player.Local;
+        if (player == null) { Say("outfit: no local player"); return; }
+        if (mode == "shops")
+        {
+            foreach (var piece in BananaOutfit.Pieces)
+                Say($"outfit: {piece.Id} sold by " + string.Join(", ",
+                    S1API.Shops.ShopManager.FindShopsByItem(piece.Id).Select(shop => shop.Name)));
+            return;
+        }
+        if (mode == "worn")
+        {
+            foreach (var slot in player.Clothing.ItemSlots.ToArray())
+                if (slot.ItemInstance != null) Say("outfit: worn " + slot.ItemInstance.ID);
+            return;
+        }
+        if (mode == "on")
+            foreach (var piece in BananaOutfit.Pieces)
+            {
+                var item = Il2CppScheduleOne.Registry.GetItem(piece.Id);
+                var definition = item?.TryCast<Il2CppScheduleOne.Clothing.ClothingDefinition>();
+                if (definition == null) { Say($"outfit: {piece.Id} is not registered"); continue; }
+                player.Clothing.InsertClothingItem(new Il2CppScheduleOne.Clothing.ClothingInstance(definition, 1,
+                    Il2CppScheduleOne.Clothing.EClothingColor.White));
+                Say("outfit: wearing " + piece.Id);
+            }
+        player.SetThirdPersonMeshesVisibility(mode != "off");
+        Say("outfit: avatar " + (mode != "off" ? "shown" : "hidden"));
     }
 
     private static void Info()

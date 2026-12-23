@@ -33,6 +33,7 @@
 - **Cargo hatch** in the tail opens when you use the boot.
 - **Two paint colours** from Chassis tuning: one for the peel, one for the ribs.
 - **Nimble.** A shorter wheelbase, more side grip and up to 44° of steering for tight streets.
+- **Banana outfit** in the clothing store: T-shirt, cap and a pair of sneakers that are far too good for this mod.
 - The **ESTONIA** plate on the back, in honour of the person who had the idea.
 
 ## Screenshots
@@ -45,17 +46,18 @@
 
 - MelonLoader 0.7.3 or newer
 - Chassis 1.15.1 or newer (installed with it by your mod manager)
+- S1API 3.2.5 or newer (installed the same way)
 
 ## Installation
 
-1. Install the Bananacar with r2modman or Gale. Chassis comes with it.
-2. In co-op, every player needs the Bananacar and the same Chassis.
+1. Install the Bananacar with r2modman or Gale. Chassis and S1API come with it.
+2. In co-op, every player needs the Bananacar and the same Chassis and S1API.
 
 ## Good to know
 
 - **Keep the mod installed for saves that own a Bananacar.** Without the mod, the game's loader stops at the car it
   does not know, and every car saved after it is missing from that save too.
-- The Bananacar is built at load time from the game's Hounddog and Chassis parts. It ships no model files.
+- The Bananacar is built at load time from the game's Hounddog and Chassis parts. The only model the mod ships is the sneaker.
 
 ## Community
 
