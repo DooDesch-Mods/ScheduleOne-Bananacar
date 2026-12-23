@@ -63,7 +63,7 @@ internal static class DebugConsole
                     Say("                                    flip > 0 swaps the steering side every flip seconds (slalom)");
                     Say("bananacar vfx on|off               - switches the banana effects on every Bananacar");
                     Say("bananacar honk                    - honks the car you sit in or the nearest one (confetti check)");
-                    Say("bananacar outfit on|body|off|worn|shops - wears the banana outfit; body/off shows or hides your avatar;");
+                    Say("bananacar outfit on|body|off|worn|shops|store|closestore - wears the banana outfit; body/off shows or hides your avatar;");
                     Say("                                    shops lists who sells each piece");
                     Say("bananacar peel                    - plays the peel-out and exhaust on the car you sit in");
                     break;
@@ -135,6 +135,15 @@ internal static class DebugConsole
         {
             foreach (var slot in player.Clothing.ItemSlots.ToArray())
                 if (slot.ItemInstance != null) Say("outfit: worn " + slot.ItemInstance.ID);
+            return;
+        }
+        if (mode is "store" or "closestore")
+        {
+            var store = UnityEngine.Object.FindObjectsOfType<Il2CppScheduleOne.UI.Shop.ShopInterface>(true)
+                .FirstOrDefault(shop => shop.Listings.ToArray().Any(l => l.Item != null && l.Item.ID == BananaOutfit.Pieces[0].Id));
+            if (store == null) { Say("outfit: no store sells the banana shirt"); return; }
+            store.SetIsOpen(mode == "store");
+            Say($"outfit: {store.ShopName} {(mode == "store" ? "opened" : "closed")}");
             return;
         }
         if (mode == "on")
