@@ -75,23 +75,39 @@ def main():
     opened = " | ".join(run(game, "bananacar outfit store"))
     check("clothing store opens with the banana shirt", "opened" in opened, opened)
     time.sleep(1.5)
+    run(game, "bananacar outfit storeend")
+    time.sleep(1)
     s1("shot")
     run(game, "bananacar outfit closestore")
     time.sleep(1)
 
+    # Jeremy's lot is open ground in full daylight.
+    for candidate in game.call("find_objects", {"name": "Jeremy", "limit": 25})["result"]["objects"]:
+        if candidate["name"] == "Jeremy" and candidate["active"]:
+            lot = game.call("inspect_object", {"handle": candidate["handle"]})["result"]["position"]
+            s1("tp", lot["x"] - 4, lot["y"] + 0.5, lot["z"] + 5, "--yaw", 150)
+            break
+    time.sleep(3)
     worn = " | ".join(run(game, "bananacar outfit on"))
     check("all three pieces put on", all("wearing " + piece in worn for piece in PIECES), worn)
     time.sleep(2)
     outfit_worn(game, "outfit slots hold all three")
+    s1("time", 1200)
 
-    answer = game.call("player_position")
-    print("  player: " + json.dumps(answer.get("result"))[:400])
-    result = answer.get("result") or {}
-    pos = result.get("position", result)
-    x, y, z = (pos["x"], pos["y"], pos["z"]) if isinstance(pos, dict) else pos[:3]
-    s1("cam", "rig", "--target", x, y, z, "--radius", 2.6, "--height", 0.4, "--tile", 960, "--hud", "hide")
-    s1("cam", "rig", "--target", x, y + 0.65, z, "--radius", 0.9, "--height", 0.1, "--tile", 960, "--hud", "hide")
-    s1("cam", "rig", "--target", x, y - 0.9, z, "--radius", 0.8, "--height", 0.35, "--tile", 960, "--hud", "hide")
+    run(game, "bananacar outfit light")
+    result = game.call("player_position")["result"]
+    x, y, z = result["position"]
+    fx, _, fz = result["forward"]
+    rx, rz = fz, -fx
+    # name, distance ahead, distance to the right, eye height, target height
+    for name, ahead, side, eye, target in (
+            ("front", 2.6, 0.0, 0.2, -0.05), ("quarter", 1.9, 1.6, 0.4, -0.1), ("back", -2.6, 0.0, 0.2, -0.05),
+            ("shirt", 1.1, 0.0, 0.25, 0.15), ("cap", 0.75, 0.25, 0.75, 0.65), ("feet", 0.75, 0.3, -0.5, -0.92),
+            ("feetclose", 0.5, 0.3, -0.62, -0.93),
+            ("feetside", 0.05, 0.65, -0.72, -0.93)):
+        print("  shot " + name)
+        s1("cam", "shot", "--eye", x + fx * ahead + rx * side, y + eye, z + fz * ahead + rz * side,
+           "--target", x, y + target, z, "--hud", "hide", "--fov", 26 if name.startswith("feet") else 45)
     s1("cam", "release")
     run(game, "bananacar outfit off")
 

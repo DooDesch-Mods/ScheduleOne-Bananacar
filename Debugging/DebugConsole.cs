@@ -63,7 +63,7 @@ internal static class DebugConsole
                     Say("                                    flip > 0 swaps the steering side every flip seconds (slalom)");
                     Say("bananacar vfx on|off               - switches the banana effects on every Bananacar");
                     Say("bananacar honk                    - honks the car you sit in or the nearest one (confetti check)");
-                    Say("bananacar outfit on|body|off|worn|shops|store|closestore - wears the banana outfit; body/off shows or hides your avatar;");
+                    Say("bananacar outfit on|body|off|worn|shops|store|storeend|closestore|light - wears the banana outfit; body/off shows or hides your avatar;");
                     Say("                                    shops lists who sells each piece");
                     Say("bananacar peel                    - plays the peel-out and exhaust on the car you sit in");
                     break;
@@ -137,6 +137,26 @@ internal static class DebugConsole
                 if (slot.ItemInstance != null) Say("outfit: worn " + slot.ItemInstance.ID);
             return;
         }
+        // A soft light from the camera's side for screenshots; "light" again removes it.
+        if (mode == "light")
+        {
+            var old = GameObject.Find("Bananacar_PhotoLight");
+            if (old != null) { UnityEngine.Object.Destroy(old); Say("outfit: photo light off"); return; }
+            var lamp = new GameObject("Bananacar_PhotoLight").AddComponent<Light>();
+            lamp.type = LightType.Directional;
+            lamp.intensity = .9f;
+            lamp.transform.rotation = Quaternion.Euler(35f, player.transform.eulerAngles.y + 160f, 0f);
+            Say("outfit: photo light on");
+            return;
+        }
+        // Added listings sit at the end of the list.
+        if (mode == "storeend")
+        {
+            foreach (var scroll in UnityEngine.Object.FindObjectsOfType<UnityEngine.UI.ScrollRect>())
+                scroll.verticalNormalizedPosition = 0f;
+            Say("outfit: store scrolled to the end");
+            return;
+        }
         if (mode is "store" or "closestore")
         {
             var store = UnityEngine.Object.FindObjectsOfType<Il2CppScheduleOne.UI.Shop.ShopInterface>(true)
@@ -146,6 +166,10 @@ internal static class DebugConsole
             Say($"outfit: {store.ShopName} {(mode == "store" ? "opened" : "closed")}");
             return;
         }
+        // The save's vest and glasses would cover the shirt.
+        if (mode == "on")
+            foreach (var slot in player.Clothing.ItemSlots.ToArray())
+                if (slot.ItemInstance != null && !slot.ItemInstance.ID.StartsWith("doodesch_bananacar")) slot.ClearStoredInstance();
         if (mode == "on")
             foreach (var piece in BananaOutfit.Pieces)
             {
