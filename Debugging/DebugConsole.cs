@@ -63,7 +63,7 @@ internal static class DebugConsole
                     Say("                                    flip > 0 swaps the steering side every flip seconds (slalom)");
                     Say("bananacar vfx on|off               - switches the banana effects on every Bananacar");
                     Say("bananacar honk                    - honks the car you sit in or the nearest one (confetti check)");
-                    Say("bananacar outfit on|body|off|worn|shops|store|storeend|closestore|light - wears the banana outfit; body/off shows or hides your avatar;");
+                    Say("bananacar outfit on|body|off|worn|shops|store|storeend|closestore|light|cart|buy|money - wears the banana outfit; body/off shows or hides your avatar;");
                     Say("                                    shops lists who sells each piece");
                     Say("bananacar peel                    - plays the peel-out and exhaust on the car you sit in");
                     break;
@@ -164,6 +164,36 @@ internal static class DebugConsole
             if (store == null) { Say("outfit: no store sells the banana shirt"); return; }
             store.SetIsOpen(mode == "store");
             Say($"outfit: {store.ShopName} {(mode == "store" ? "opened" : "closed")}");
+            return;
+        }
+        // Presses the open store's own buttons: each listing's "Add to Cart", then "Purchase".
+        if (mode is "cart" or "buy")
+        {
+            var shop = UnityEngine.Object.FindObjectsOfType<Il2CppScheduleOne.UI.Shop.ShopInterface>(true)
+                .FirstOrDefault(s => s.IsOpen);
+            if (shop == null) { Say("outfit: no store is open"); return; }
+            if (mode == "cart")
+            {
+                foreach (var listing in UnityEngine.Object.FindObjectsOfType<Il2CppScheduleOne.UI.Shop.ListingUI>(true))
+                {
+                    if (listing.Listing?.Item == null || !listing.Listing.Item.ID.StartsWith("doodesch_bananacar")) continue;
+                    listing.BuyButton.onClick.Invoke();
+                    Say($"outfit: added {listing.Listing.Item.ID}, {listing.Listing.QuantityInCart} in cart");
+                }
+                return;
+            }
+            var button = shop.Cart.buyButton;
+            if (!button.interactable) { Say("outfit: Purchase is disabled: " + shop.Cart.ProblemText.text); return; }
+            button.onClick.Invoke();
+            Say("outfit: pressed Purchase");
+            return;
+        }
+        if (mode == "money")
+        {
+            var money = NetworkSingleton<Il2CppScheduleOne.Money.MoneyManager>.Instance;
+            Say("outfit: money " + (money.cashBalance + money.onlineBalance).ToString("F0", CultureInfo.InvariantCulture));
+            foreach (var slot in PlayerSingleton<Il2CppScheduleOne.PlayerScripts.PlayerInventory>.Instance.hotbarSlots.ToArray())
+                if (slot.ItemInstance != null) Say($"outfit: holds {slot.ItemInstance.ID} x{slot.Quantity}");
             return;
         }
         // The save's vest and glasses would cover the shirt.

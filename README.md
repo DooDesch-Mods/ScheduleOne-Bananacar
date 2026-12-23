@@ -8,7 +8,7 @@
 > ESTONIA plate on the back. Jeremy sells it for $4,999. **The idea is Estonia's** - all hail Estonia, patron saint of
 > potassium.
 
-![Version](https://img.shields.io/badge/version-1.1.0-blue)
+![Version](https://img.shields.io/badge/version-1.2.0-blue)
 ![Game](https://img.shields.io/badge/game-Schedule%20I-purple)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.3+-green)
 ![Needs Chassis](https://img.shields.io/badge/needs-Chassis-orange)
@@ -40,6 +40,8 @@
 |---|---|
 | ![The horn fires mini bananas and glitter](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/horn.jpg) | ![The first-person cockpit with the banana display](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/cockpit.jpg) |
 | ![The ESTONIA plate on the back](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/plate.jpg) | ![Four banana leaf seats in an open peel](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/parked.jpg) |
+
+![The banana outfit and a close look at the sneakers](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Bananacar/main/docs/img/outfit.jpg)
 
 ## Requirements
 

@@ -4,6 +4,14 @@ All notable changes to Bananacar are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 project adheres to Semantic Versioning.
 
+## [1.2.0] - 2026-12-23
+
+### Added
+- Thrifty Threads sells a banana T-shirt ($30), a banana cap ($40) and banana sneakers ($40).
+
+### Changed
+- Needs S1API 3.2.5 or newer.
+
 ## [1.1.0] - 2026-12-07
 
 ### Added
