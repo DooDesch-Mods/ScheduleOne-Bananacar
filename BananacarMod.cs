@@ -15,7 +15,7 @@ using Object = UnityEngine.Object;
 
 [assembly: MelonInfo(typeof(Bananacar.BananacarMod), "Bananacar", DooDesch.ModVersion.Current, "DooDesch", "https://github.com/DooDesch-Mods/ScheduleOne-Bananacar")]
 [assembly: MelonGame("TVGS", "Schedule I")]
-[assembly: MelonAdditionalDependencies("Chassis")]
+[assembly: MelonAdditionalDependencies("Chassis", "S1API")]
 
 namespace Bananacar;
 
@@ -36,6 +36,7 @@ public sealed class BananacarMod : MelonMod
         Log = LoggerInstance;
         Log.Msg("Bananacar idea by Estonia.");
         BananaVfx.Install(HarmonyInstance);
+        BananaOutfit.Install();
     }
 
 #if DEBUG

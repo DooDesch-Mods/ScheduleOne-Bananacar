@@ -2,10 +2,11 @@
   "name": "Bananacar",
   "version_number": "1.1.0",
   "website_url": "https://github.com/DooDesch-Mods/ScheduleOne-Bananacar",
-  "description": "A drivable banana: four leaf seats, a squeaky horn that fires mini bananas, an ESTONIA plate. Jeremy sells it. Idea by Estonia. Needs Chassis.",
+  "description": "A drivable banana: four leaf seats, a squeaky horn that fires mini bananas, an ESTONIA plate. Jeremy sells it. Idea by Estonia. Needs Chassis and S1API.",
   "dependencies": [
     "LavaGang-MelonLoader-0.7.3",
-    "DooDesch-Chassis-1.15.1"
+    "DooDesch-Chassis-1.15.1",
+    "ifBars-S1API_Forked-3.2.5"
   ],
   "contributors": [
     "DooDesch",
