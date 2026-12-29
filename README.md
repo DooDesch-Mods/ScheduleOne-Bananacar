@@ -4,6 +4,8 @@
 
 **Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3362) · [Thunderstore](https://thunderstore.io/c/schedule-i/p/DooDesch/Bananacar/) · [GitHub Releases](https://github.com/DooDesch-Mods/ScheduleOne-Bananacar/releases)
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3362) or [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-Bananacar/releases/latest).
+
 > A whole banana on four wheels. Four banana leaf seats, a squeaky horn that fires mini bananas and glitter, and an
 > ESTONIA plate on the back. Jeremy sells it for $4,999. **The idea is Estonia's** - all hail Estonia, patron saint of
 > potassium.
