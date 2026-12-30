@@ -2,6 +2,8 @@
 
 > 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/bananacar](https://support.doodesch.de/bananacar).
 
+📖 **Documentation:** [docs.doodesch.de/mods/bananacar/](https://docs.doodesch.de/mods/bananacar/)
+
 **Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3362) · [Thunderstore](https://thunderstore.io/c/schedule-i/p/DooDesch/Bananacar/) · [GitHub Releases](https://github.com/DooDesch-Mods/ScheduleOne-Bananacar/releases)
 
 > 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3362) or [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-Bananacar/releases/latest).
